@@ -28,7 +28,7 @@ setup(
     ],
     packages=find_packages(),
     install_requires=["cffi>=2.0.0"],
-    setup_requires=["cffi>=2.0.0", "setuptools-golang", "setuptools_scm"],
+    setup_requires=["cffi==2.1.1", "setuptools-golang==2.9.0", "setuptools_scm==10.3.4"],
     build_golang={"root": "github.com/Scalr/pygohcl"},
     ext_modules=[Extension("pygohcl", ["pygohcl.go"])],
     cffi_modules=[
